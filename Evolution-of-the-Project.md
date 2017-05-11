@@ -1,5 +1,7 @@
-talk about the project
+Initially, I had no idea what I wanted to do for the final project for ECE 387: Embedded Systems. I was stuck for a long time until Dr. R suggested I use a robot kit from JJRobots. The kit I used was one for a laser pointer robot.  This robot is a box that encases an Arduino.  On the top of this case is two servo motors mounted on top of each other.  These motors rotate in the x and y direction; the bottom in the x and the top in the y direction.  The joystick is used to control the movements of the motors, however the motors can operate on their own.  
 
+## Components
+The components used were 3-d printed parts for the base and case of the robot as well as the servo motor holder.  Additionally, I used an ArduinioUno, two servo motors, a joystick, jumper wires and a breadboard.  
 
 ## Pin Connections
 * Servo1 Red Wire:	        Power
@@ -15,3 +17,6 @@ talk about the project
 
 
 ## Constraints
+During this project, I encountered a lot of challenges.  The first one was not enough power and ground pins on the arduino.  To solve this, I used a breadboard to ensure I could control all aspects of the project.  The second challenge I encountered was the 3-D printed parts from the company.  These parts were not well made.  They were sloppy and poorly constructed.  The holes were not large enough and the servo motor holders were not sized correctly.  I could not mount the two servo motors because of this and had to hot glue them together.  Additionally, the component that held the "laser" (which in reality was just a mini flashlight) was two heavy for the servo motors and the component was not made correctly to fit onto the attachment of the servo motor.
+
+![shows base and glued part](https://github.com/ryersea/387-Final-Laser-Pointer-Robot/blob/master/IMG_9902.JPG)
