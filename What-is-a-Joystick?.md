@@ -3,3 +3,9 @@ The joystick is a way for a user to control the movements of another component t
 ![Joy Stick](https://github.com/ryersea/387-Final-Laser-Pointer-Robot/blob/master/IMG_9919.JPG)
 
 The values for the analog channels that it is connected to are between 0 and 1023. The resting position of the joystick is (511, 511).  When moving the joystick to the positions shown below, the values read as follows.
+
+![position values](https://github.com/ryersea/387-Final-Laser-Pointer-Robot/blob/master/Joy_diagram.jpeg)
+
+The set up for just a joystick with an arduino is shown below.
+
+![pin schematic](https://github.com/ryersea/387-Final-Laser-Pointer-Robot/blob/master/0_Joystick_with_Arduino_bb.png)
