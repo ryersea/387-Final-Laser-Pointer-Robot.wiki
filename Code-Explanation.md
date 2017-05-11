@@ -45,8 +45,7 @@ The first code is for ensuring both servo motors work.  This code allows for bot
     }
 
 
-The second code uses a joystick to control the two servo motors.
-
+The second code uses a joystick to control the two servo motors.  It creates two servo objects and attaches them to their respective pins, similar to the first code.  It also creates to variables for the joystick.  It creates one for the x axis that is connected to the analog input 0 pin, as well as one for the y axis that is connected to the analog input 1 pin. The code then reads the x and y values and scales it to a time between 900 and 2100 microseconds so that the motors operate within a reasonable speed to when the joystick moves.  It then changes the position based off of these values and the motors spin accordingly.
 
 `
 
