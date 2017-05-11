@@ -1,6 +1,6 @@
 Explain both codes
 `
-    #include <Servo.h> 
+     #include <Servo.h> 
 
     Servo motor; //first servo motor
     Servo motor1; // second servo motor
