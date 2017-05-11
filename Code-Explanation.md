@@ -1,5 +1,7 @@
 Explain both codes
+
 `
+
      #include <Servo.h> 
 
     Servo motor; //first servo motor
