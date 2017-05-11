@@ -38,6 +38,6 @@ Explain both codes
 
     Serial.println(theta); 
 
+    }
 
-  }
 `
