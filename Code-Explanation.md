@@ -1,5 +1,7 @@
-Explain both codes
+The following two codes are the ones I used for this project.
 
+
+The first code is for ensuring both servo motors work.  This code allows for both servo motors to operate on their own without anything controlling them.  This code creates two servo objects and attaches them to pins (10 and 9 respectively). The servo motor on top attaches to pin 10 and moves the motor up and down along the y axis.  The servo motor on the bottom moves both itself and the second servo motor (based on how they are attached) left or right along the x axis.  The code then creates two variables, state and theta, which are used to move the motors back and forth.  Based on the state value, one will be either added or subtracted from theta creating a difference in position.  The motors will then move based on the position of theta.
 `
 
      #include <Servo.h> 
